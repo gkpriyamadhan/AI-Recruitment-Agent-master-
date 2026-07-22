@@ -1,0 +1,7 @@
+Timestamp,Name,Email,Phone number,Match Score (%),Matching Keywords,Missing Keywords,Screening Decision,Interview Questions
+2026-07-22 12:22:30,Test Candidate,test@candidate.com,+1000000000,80.0,"Python, AWS",Kubernetes,HIRE,1. Tell us about AWS.
+2026-07-22 12:23:21,Alex Rivera,alex.rivera@example.com,+1 (555) 839-2001,22.6,"Develop, Developer, Docker, Git, Java, Linux, Pro, Python, Soft, Strong, Summary, Technical","ARM, AVX, Ability, Analyze, Assembly, BIOS, Bachelor, CPU, Collaborate, Computer, Contribute, Contributions, Debug, Electrical, Engineering, Excellent, Familiarity, GDB, IDA, Key, Knowledge, Master, Neon, Passion, Preferred, Prior, Proficiency, Qualifications, RISC, RTOS, Requirements, Responsibilities, Reverse, SIMD, SSE, Science, The, UEFI, WinDbg, Windows, You",HIRE,"1. Describe your practical experience with ARM and how you would apply it to this role.
+2. Describe your practical experience with AVX and how you would apply it to this role.
+3. Describe your practical experience with Ability and how you would apply it to this role.
+4. Describe your practical experience with Analyze and how you would apply it to this role.
+5. Describe your practical experience with Assembly and how you would apply it to this role."

@@ -1,0 +1,24 @@
+Alex Rivera
+Senior Software Engineer
+Email: alex.rivera@example.com
+Phone: +1 (555) 839-2001
+Location: San Francisco, CA
+
+PROFESSIONAL SUMMARY:
+Results-driven Senior Software Engineer with over 6 years of experience building scalable backend microservices, REST APIs, and full-stack web applications. Proficient in Python, Django, FastAPI, React, PostgreSQL, Docker, AWS, Git, and Agile methodologies. Strong expertise in automated resume processing, database management, and unit testing.
+
+SKILLS:
+- Languages & Frameworks: Python, Django, FastAPI, React, JavaScript, HTML, CSS, SQL
+- Cloud & DevOps: AWS (EC2, S3), Docker, Kubernetes, CI/CD, Git, Linux
+- Databases & Tools: PostgreSQL, Redis, MongoDB, Pytest, AutoGen, REST API, Jira
+- Methodologies: Microservices, Agile, Scrum, Technical Leadership
+
+EXPERIENCE:
+Senior Python Developer | TechCorp Solutions (2021 - Present)
+- Architected high-throughput REST APIs using Python, FastAPI, and PostgreSQL serving 1M+ daily requests.
+- Integrated Docker and AWS EC2/S3 deployment pipelines reducing infrastructure costs by 25%.
+- Led a team of 5 engineers in developing automated multi-agent LLM screening workflows.
+
+Software Engineer | Innovate Systems (2018 - 2021)
+- Built web dashboards using React and Django for data visualization.
+- Implemented unit testing suites with Pytest reaching 90%+ code coverage.
